@@ -1,7 +1,7 @@
 {
   "name": "Harbor Heat",
-  "version": "0.3.0",
-  "builtAt": "2026-12-01T18:29:47.231Z",
+  "version": "0.6.0",
+  "builtAt": "2026-12-02T05:59:36.436Z",
   "files": [
     {
       "file": ".DS_Store",
@@ -44,9 +44,9 @@
       "sha256": "f60c3a4424a1fa885daa2469af2712c1fed6100fd0418e33eb93e986fb918432"
     },
     {
-      "file": "assets/index-B913YA_T.js",
-      "bytes": 1164601,
-      "sha256": "130dd057310c78b1865a22f79a747aacb354683a5349c532faba63db0770f14d"
+      "file": "assets/index-BRlstJhv.js",
+      "bytes": 1177963,
+      "sha256": "48c633acbeef14f1e203a826bb7277218e3c13735613a7a1bf1a30ac916fc223"
     },
     {
       "file": "assets/index-CT9NIfYw.css",
@@ -226,7 +226,7 @@
     {
       "file": "index.html",
       "bytes": 1002,
-      "sha256": "ec8f7ae296f89e3c393e9de477182b0314ec947ccf4c2d3982bff72593cf7564"
+      "sha256": "3f5023bd165c018312da21f5a1500f1599851532a8a2180988fb47b5ada69ee7"
     },
     {
       "file": "server/.htaccess",
@@ -257,6 +257,41 @@
       "file": "setup.php",
       "bytes": 1388,
       "sha256": "130fff8d5c0422e01206399c68c4c907a3703cb023b38556d5d7ea7e35d22566"
+    },
+    {
+      "file": "sky/sky-11.jpg",
+      "bytes": 150728,
+      "sha256": "44a6a0e31fa8283136bdff29873e733f5b682bb8f3d4b057ecd1da358e0ea68b"
+    },
+    {
+      "file": "sky/sky-15.jpg",
+      "bytes": 134794,
+      "sha256": "4c6cf72c24eb547653f0649ffb9cda062160060c355752b5085bf656625f98fd"
+    },
+    {
+      "file": "sky/sky-18.jpg",
+      "bytes": 111159,
+      "sha256": "79d8bc66ae9b699f83a9ba5e4215ade2426ceebd15a884ba083bf80ec9655ab1"
+    },
+    {
+      "file": "sky/sky-19_5.jpg",
+      "bytes": 113487,
+      "sha256": "dd5b22b0bdd1bf60e8502c412fb4acec5f660651b49de9f49eddc3690938ddd9"
+    },
+    {
+      "file": "sky/sky-23.jpg",
+      "bytes": 124555,
+      "sha256": "dfa1fe2e0664a8ff1dcb360e9108d53998e59dd022cf929a5f592792e6289ab8"
+    },
+    {
+      "file": "sky/sky-8.jpg",
+      "bytes": 135403,
+      "sha256": "3d2ecd6a4927a91f5c378d6919408a1ecaba8da2a252b76aea9f02ca050291e3"
+    },
+    {
+      "file": "sky/sky.json",
+      "bytes": 494,
+      "sha256": "65e6984c35bc5be8478da5fbe41bf5d19f24327046c7818981f2dc8f23ef3535"
     },
     {
       "file": "THREE-LICENSE.txt",

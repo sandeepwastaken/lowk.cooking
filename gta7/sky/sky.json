@@ -1,0 +1,38 @@
+[
+ {
+  "hour": 11,
+  "file": "sky-11.jpg",
+  "e": 0.22973,
+  "name": "Late morning"
+ },
+ {
+  "hour": 15,
+  "file": "sky-15.jpg",
+  "e": 0.23449,
+  "name": "Afternoon"
+ },
+ {
+  "hour": 18,
+  "file": "sky-18.jpg",
+  "e": 0.092119,
+  "name": "Golden hour"
+ },
+ {
+  "hour": 19.5,
+  "file": "sky-19_5.jpg",
+  "e": 17.211,
+  "name": "Dusk"
+ },
+ {
+  "hour": 23,
+  "file": "sky-23.jpg",
+  "e": 24.69,
+  "name": "Night"
+ },
+ {
+  "hour": 8,
+  "file": "sky-8.jpg",
+  "e": 0.19469,
+  "name": "Morning"
+ }
+]
