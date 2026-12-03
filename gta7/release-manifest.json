@@ -1,7 +1,7 @@
 {
   "name": "Harbor Heat",
-  "version": "0.11.0",
-  "builtAt": "2026-12-03T16:10:53.504Z",
+  "version": "0.12.0",
+  "builtAt": "2026-12-03T16:48:01.972Z",
   "files": [
     {
       "file": ".DS_Store",
@@ -219,9 +219,9 @@
       "sha256": "8bb0fff542bb412717b999e35969e2033fe3279576115f89919096953b66908d"
     },
     {
-      "file": "assets/index-xBRvZCD3.js",
-      "bytes": 1210362,
-      "sha256": "5ac4c823acdbf086c226d3edc1706b4cb74e95efd68ef8271d6bb20cb229cfd2"
+      "file": "assets/index-Dy_z20sx.js",
+      "bytes": 1215243,
+      "sha256": "6fabf20471e230c859cac31a08fcfafc93c3b1141039eca6c101c52ceb0447af"
     },
     {
       "file": "assets/optimized/.DS_Store",
@@ -389,14 +389,14 @@
       "sha256": "dd049bebe3a1f0987984a9246c66e1da53dbc48ba77008e22bd5ab78dd483d70"
     },
     {
-      "file": "assets/three-DQCzJfWR.js",
-      "bytes": 1097574,
-      "sha256": "e09e44732b861728ff3fbf5e7c88e7e600b20b3f4715eb25939b4cc7b5c1f435"
+      "file": "assets/three-CQnTDJJV.js",
+      "bytes": 1098927,
+      "sha256": "7af91e9d06679e0d87e4eccd1ef4af35c032d31c76d54e5e3f36f2cefae644c0"
     },
     {
       "file": "index.html",
       "bytes": 1002,
-      "sha256": "6af94ce43ee378117d78c470599e5b55c3deede32caed67758fc29de6ebc74b0"
+      "sha256": "ad999f6a5c78bb81c8ceeb8558dde484169fd575abf4b32917a18ef4c7c30d91"
     },
     {
       "file": "server/.htaccess",
