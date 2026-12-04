@@ -57,7 +57,9 @@ try {
         $out=['code'=>$code,'peer'=>$id,'token'=>$token,'host'=>$host,'peers'=>peers($db,$code),'invite'=>$invite];
     } else {
         $code=clean_code($in['code']??'');$me=auth($db,$code,$in['token']??null);$id=(int)$me['id'];
-        limit($db,'peer:'.$id,600);
+        // the relay polls up to 25 times a second while a game is on: 600 a minute (10 a second)
+        // ran out within half a minute on a quick server and stalled everyone for the rest of it
+        limit($db,'peer:'.$id,1800);
         $host=(int)run($db,'SELECT host FROM rooms WHERE code=?',[$code])->fetchColumn();
         $out=['ok'=>true];
         if($action==='signal') {
