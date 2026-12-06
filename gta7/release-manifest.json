@@ -1,7 +1,7 @@
 {
   "name": "Harbor Heat",
-  "version": "0.16.1",
-  "builtAt": "2026-12-05T22:34:20.203Z",
+  "version": "0.16.2",
+  "builtAt": "2026-12-06T00:17:34.416Z",
   "files": [
     {
       "file": ".DS_Store",
@@ -250,13 +250,18 @@
     },
     {
       "file": "ASSET-LICENSES.md",
-      "bytes": 4462,
-      "sha256": "5a7a4948e632be51db7bf895dbf3a752d22cf8279ae1cab279df0d397578c2b0"
+      "bytes": 5336,
+      "sha256": "9e7206f6d725db79ceda8b464b2783b3ba864fca58d6fc541193827078509308"
     },
     {
       "file": "assets/.DS_Store",
       "bytes": 10244,
       "sha256": "7a1b133f4a4da0be047726aebddf3e62bf38b7d46f4d25afdd1aa7b3ae50051f"
+    },
+    {
+      "file": "assets/botChat.worker-47yEpcs5.js",
+      "bytes": 548858,
+      "sha256": "d346d49c8fb4c4335a2eda36da4f1bd15af1127e24a6667f095de77407fbb9d7"
     },
     {
       "file": "assets/cloudNoiseWorker-DDmIGLjA.js",
@@ -274,19 +279,14 @@
       "sha256": "d8236eeacb1d801b6b03c4b21f9e1ff9c5d304431bd1f052cb1798966279622a"
     },
     {
-      "file": "assets/cud.worker-BUjerG6u.js",
-      "bytes": 5281,
-      "sha256": "cf856af3b04c552115cfccd1c58a73fe422bff9bfcc36a6db4c779266e6bbdec"
+      "file": "assets/index-BcZ-4G4P.css",
+      "bytes": 59419,
+      "sha256": "66cb6f654461249001d646b4d3c44fdbf18b3febb3df0acfebd76ca8436bb732"
     },
     {
-      "file": "assets/index-DeYJMChk.js",
-      "bytes": 1313294,
-      "sha256": "75018c5111089cb201749e959aee7e541496bc5c98f48ac8924d1509ede1e59b"
-    },
-    {
-      "file": "assets/index-DrH9Tuvp.css",
-      "bytes": 57379,
-      "sha256": "6cee47135e3011c5371778fd885b841d8ced1b15c842e7723a6afd4bca016266"
+      "file": "assets/index-DIv89jYA.js",
+      "bytes": 2756352,
+      "sha256": "f849b8730d98b84eebb359a944763e5c9f47666dc32a63b9713d4b170086495b"
     },
     {
       "file": "assets/optimized/.DS_Store",
@@ -439,6 +439,11 @@
       "sha256": "a7eddd0da1112e28016172723b6fefe4c02fe05c8ecfbdc370df58fc90ce9bde"
     },
     {
+      "file": "assets/ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm",
+      "bytes": 26861777,
+      "sha256": "49871f5a4409519797e127440868a6d1923339d9185907f301a5b2a1d90af082"
+    },
+    {
       "file": "assets/terrain/height.bin",
       "bytes": 2101250,
       "sha256": "b971265e4f15a83d9788c6b832139ceab8ea8b2a947c1d74d244bb63e884a310"
@@ -454,9 +459,9 @@
       "sha256": "dd049bebe3a1f0987984a9246c66e1da53dbc48ba77008e22bd5ab78dd483d70"
     },
     {
-      "file": "assets/three-DAeWKQF5.js",
-      "bytes": 1098972,
-      "sha256": "4f133880fa5e641b7b0a4c3ff8a1a3b59a281d057dba4913fa8b792089b46e8a"
+      "file": "assets/three-B2RfR0ft.js",
+      "bytes": 1100347,
+      "sha256": "a46e57981d4c404bfb9be662b71195e3f0658842428263e1b4c94f39ef84a8e4"
     },
     {
       "file": "assets/ui/wear/blouse.webp",
@@ -711,7 +716,27 @@
     {
       "file": "index.html",
       "bytes": 1002,
-      "sha256": "5af54cdeb2aa8e7a9645ec6854036450faf5aa1bb4ddcbcf8afe4cbb066ca8f3"
+      "sha256": "b1b376511e2f7364933e31a1a559eeb00b3a49ef2a57aadc1ce2fbb1cc2b5910"
+    },
+    {
+      "file": "licenses/JINJA-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "d6e7b19451c1b3d1d66353bb4b1274138953b3bfd9ae60c56e77b1f548796982"
+    },
+    {
+      "file": "licenses/ONNXRUNTIME-LICENSE.txt",
+      "bytes": 1141,
+      "sha256": "7e4dcbc91877710bf38967e3c9018f16724233e25175e40d7c4f8a0a9b4e54d1"
+    },
+    {
+      "file": "licenses/TOKENIZERS-LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "file": "licenses/TRANSFORMERS-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
       "file": "server/.htaccess",

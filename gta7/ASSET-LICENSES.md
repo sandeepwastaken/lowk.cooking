@@ -51,3 +51,13 @@ Road traffic uses the following imported models. The six generic models are simp
 | Runtime file | Source | Author | Licence |
 |---|---|---|---|
 | `assets/optimized/helicopter.glb` | [Light helicopter](https://www.innerscene.com/tools/library/3d-parts/light-helicopter-eab26245) | Innerscene | CC0-1.0 |
+
+## Human head anatomy
+
+The head mesh in `src/traffic/anatomicalHead.json` is derived from the MakeHuman hm08 base, explicitly released under CC0 in September 2020 by Data Collection AB, Joel Palmius, and Jonas Hauquier. Source: https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj . `scripts/generate-head.mjs` extracts the head and eye helpers, subdivides the portrait mesh, and maps it to the game's rig. Only head geometry is used.
+
+## Local bot dialogue
+
+Transformers.js is Apache-2.0 licensed. Qwen2.5-0.5B-Instruct is Apache-2.0 licensed; its free ONNX weights download from `onnx-community/Qwen2.5-0.5B-Instruct` on Hugging Face on first use. Dialogue runs locally in a WebAssembly worker. No inference API or paid service is used.
+
+Bundled runtime license texts are retained in `licenses/` and copied into the release package.
