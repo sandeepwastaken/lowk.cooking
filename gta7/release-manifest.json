@@ -1,7 +1,7 @@
 {
   "name": "Harbor Heat",
-  "version": "0.16.4",
-  "builtAt": "2026-12-07T04:49:17.251Z",
+  "version": "0.16.5",
+  "builtAt": "2026-12-07T11:54:27.810Z",
   "files": [
     {
       "file": ".DS_Store",
@@ -284,9 +284,9 @@
       "sha256": "c24208579f4a71fae2aa022cef7b26ac9aefc574806a9ce19a00bf62b7cd83b4"
     },
     {
-      "file": "assets/index-Ca1kvxNm.js",
-      "bytes": 1352071,
-      "sha256": "6edfd9ff94bda4c4d6a12cea59a4268c920e742b98c035f46bd5239136555ced"
+      "file": "assets/index-CBooFwFF.js",
+      "bytes": 1925294,
+      "sha256": "b9c548c5b2bcae61632ce2ec707a2bac5689ebaccf12649b528eb4e24d01b2c3"
     },
     {
       "file": "assets/optimized/.DS_Store",
@@ -716,7 +716,7 @@
     {
       "file": "index.html",
       "bytes": 1002,
-      "sha256": "22257a4fec378a67efe68886c5021c8d5242c25c036935af67e6f2909bbb6e1d"
+      "sha256": "2404503766d8f9d2a90b994eb37a675081ffb8ccd8ea2dae199bd1945f130c3a"
     },
     {
       "file": "licenses/JINJA-LICENSE.txt",
