@@ -1,7 +1,7 @@
 {
   "name": "Harbor Heat",
-  "version": "0.16.6",
-  "builtAt": "2026-12-07T12:16:50.703Z",
+  "version": "0.16.7",
+  "builtAt": "2026-12-07T18:50:51.522Z",
   "files": [
     {
       "file": ".DS_Store",
@@ -259,9 +259,9 @@
       "sha256": "7a1b133f4a4da0be047726aebddf3e62bf38b7d46f4d25afdd1aa7b3ae50051f"
     },
     {
-      "file": "assets/botChat.worker-47yEpcs5.js",
-      "bytes": 548858,
-      "sha256": "d346d49c8fb4c4335a2eda36da4f1bd15af1127e24a6667f095de77407fbb9d7"
+      "file": "assets/botChat.worker-ZlTzO5WN.js",
+      "bytes": 551819,
+      "sha256": "b76c215a9de743aede91d6e5f93edbb0662d24ff925b3fa2ff1e24cafe0ae11d"
     },
     {
       "file": "assets/cloudNoiseWorker-DDmIGLjA.js",
@@ -279,14 +279,14 @@
       "sha256": "d8236eeacb1d801b6b03c4b21f9e1ff9c5d304431bd1f052cb1798966279622a"
     },
     {
-      "file": "assets/index-5w8QsWO4.css",
-      "bytes": 60630,
-      "sha256": "c24208579f4a71fae2aa022cef7b26ac9aefc574806a9ce19a00bf62b7cd83b4"
+      "file": "assets/index-BamDYCCT.js",
+      "bytes": 1950661,
+      "sha256": "1c2b7f2dd5d7f34f0500178ff9dca3a1a8e3505d568f01fa13266c9b26458ea2"
     },
     {
-      "file": "assets/index-C9EmGrc8.js",
-      "bytes": 1925491,
-      "sha256": "fb84d2cb3437ec6445f4ad0b42025e54ee9758e561bdebc5fcebb0973088ee4f"
+      "file": "assets/index-Bb7NScla.css",
+      "bytes": 63550,
+      "sha256": "254ecca9b202aeefcc3247f996c19011413acbc9fd182ce64b4b1233baa9095d"
     },
     {
       "file": "assets/optimized/.DS_Store",
@@ -716,7 +716,7 @@
     {
       "file": "index.html",
       "bytes": 1002,
-      "sha256": "55285364a888e7d5320b21582315e9a231407286b468e9d6261537ef14d971b7"
+      "sha256": "642de43b99cd7abba7a21e1bbbccc748252334c0a4fdd1e55e142c0b98569ad6"
     },
     {
       "file": "licenses/JINJA-LICENSE.txt",
